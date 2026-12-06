@@ -1,6 +1,6 @@
 # Data Center Site Audit: County Data Collection
 
-Python scripts and output files for the county-level data behind the data center site audit (MIS6399 research paper, UT Dallas). Everything comes from public Census and BLS sources, and each output row carries its source URL. The audit screened 9 data center sites and kept 5 for analysis (PRIN, RENO, ALTO, FORC, BOYD). The collection scripts pull all 9 counties, so the CSVs and workbooks include the 4 dropped sites (MESA, TEMP, LOCK, KCMO).
+Python scripts and output files for the county-level data behind the data center site audit (MIS6399 research paper, UT Dallas). Everything comes from public Census and BLS sources, and each output row carries its source URL. The audit screened 10 data center sites and kept 5 for analysis (PRIN, RENO, ALTO, FORC, BOYD). LEBA was dropped after initial site screening, so this repo has no data for it. The collection scripts pull the other 9 counties, so the CSVs and workbooks also include 4 dropped sites (MESA, TEMP, LOCK, KCMO).
 
 ## Sites
 
@@ -15,6 +15,7 @@ Python scripts and output files for the county-level data behind the data center
 | TEMP | Bell County, TX | 48027 | Dropped |
 | LOCK | Niagara County, NY | 36063 | Dropped |
 | KCMO | Clay County, MO | 29047 | Dropped |
+| LEBA | CyrusOne / Cincinnati Bell, Lebanon, OH | n/a | Dropped after initial site screening |
 
 ## Data manifest
 
