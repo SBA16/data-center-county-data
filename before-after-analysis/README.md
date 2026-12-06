@@ -1,7 +1,5 @@
 # Data Center Before/After Impact Analysis
 
-## Project Overview
-
 This analysis examines changes in county-level economic and socioeconomic indicators before and after the opening of major data centers across the United States.
 
 Developed as part of the MIS 6399 graduate project at The University of Texas at Dallas, the analysis uses historical data from 2005–2025 to evaluate whether observed changes exceed expected historical trends.
