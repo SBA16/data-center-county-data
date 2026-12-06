@@ -73,7 +73,4 @@ An internet connection is required to retrieve state-level FRED data. The notebo
 
 The analysis identifies associations rather than definitive causal effects. Short historical periods, overlapping economic events, limited control variables, and multiple statistical comparisons may affect the reliability of the estimates.
 
-## Academic Project
 
-**Course:** MIS 6399  
-**University:** The University of Texas at Dallas
