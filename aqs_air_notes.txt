@@ -1,0 +1,77 @@
+AIR QUALITY (EPA AQS): SOURCE NOTES
+================================================================
+
+Measures
+----------------------------------------------------------------
+  air_pm25_annual_mean: Annual mean of 24-hour PM2.5 readings; mean across complete monitors in the county
+  air_ozone_4th_max_8hr: 4th-highest daily max 8-hour ozone average in the year; mean across complete monitors in the county
+
+  Only monitors meeting EPA's completeness rule are used.
+  A blank Value means NOT MEASURED (no usable monitor). It never means zero or clean air.
+  Years published by EPA: 2000-2025.
+
+Years with data (out of 26 published)
+----------------------------------------------------------------
+Site  FIPS      PM2.5 mean   Ozone 4th max
+PRIN  41013          17/26            0/26
+RENO  32031          26/26           26/26
+MESA  04013          26/26           26/26
+TEMP  48027           6/26           16/26
+ALTO  19153          26/26           26/26
+FORC  37161           0/26            0/26
+BOYD  51117           0/26            0/26
+LOCK  36063          11/26           26/26
+KCMO  29047          25/26           26/26
+
+How stable is each series? (monitor continuity)
+----------------------------------------------------------------
+  The county Value averages whichever monitors qualified that year, and that group changes.
+  The ANCHOR monitor is the one that reported in the most years. Its own values
+  (Value_Anchor_Monitor) come from one instrument, so use them for before/after comparisons.
+
+Site  Measure                  Years w/ data  Anchor monitor Anchor yrs Set changed
+PRIN  air_pm25_annual_mean                17          0100-1         14           4
+RENO  air_pm25_annual_mean                26          0016-1         20          11
+MESA  air_pm25_annual_mean                26          9997-1         21          23
+TEMP  air_pm25_annual_mean                 6          1045-1          6           0
+ALTO  air_pm25_annual_mean                26          0030-1         22          11
+LOCK  air_pm25_annual_mean                11          2008-1          9           2
+KCMO  air_pm25_annual_mean                25          0005-4         12           5
+RENO  air_ozone_4th_max_8hr               26          0020-1         26           5
+MESA  air_ozone_4th_max_8hr               26          0019-1         26          15
+TEMP  air_ozone_4th_max_8hr               16          1047-1         16           1
+ALTO  air_ozone_4th_max_8hr               26          0030-1         19           3
+LOCK  air_ozone_4th_max_8hr               26          1006-1         26           0
+KCMO  air_ozone_4th_max_8hr               26          0003-1         26           2
+
+Certification status of the data used (rows with data)
+----------------------------------------------------------------
+   172  Certified
+    66  Uncertified (past due)
+    14  Certified; Uncertified (past due)
+     6  Certification not required
+     4  Certification not required; Certified
+     3  Certification not required; Uncertified (past due)
+     3  Requested but not yet concurred; Uncertified (past due)
+     3  Was Certified but data changed
+     2  Certification not required; Certified; Uncertified (past due)
+     2  Certified; Requested but not yet concurred; Uncertified (past due)
+     2  Requested but not yet concurred
+     1  Certified - QA issues identified
+     1  Certification not required; Requested but not yet concurred; Uncertified (past due)
+     1  Certified; Requested but not yet concurred
+     1  Certification not required; Certified; Requested but not yet concurred; Uncertified (past due)
+     1  Certified; Certified - QA issues identified; Uncertified (past due)
+     1  Certified; Was Certified but data changed
+  Rows flagged CAUTION (EPA notes QA issues or changed data): 6
+  Rows flagged INFO (certification not submitted/complete, a paperwork gap): 95
+  These are EPA's own labels for each record. INFO does not mean the numbers are wrong.
+
+Cautions
+----------------------------------------------------------------
+  Monitors may sit far from any data center inside the county.
+  Monitor-years where one monitor showed more than one value (averaged): 27
+  Units come straight from EPA's file (see the Units column).
+  Years with wildfire smoke keep their smoke-affected readings unless EPA excluded them.
+
+Event types seen in the rows used: Events Included, No Events

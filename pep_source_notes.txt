@@ -1,0 +1,110 @@
+CENSUS COUNTY DATA: SOURCE NOTES
+================================================================
+
+Two measures (population, housing_units), each built from three Census
+files. Source A = 2000-2009, B = 2010-2019, C = 2020-2025.
+
+POPULATION
+----------------------------------------------------------------
+Source A: 2000-2009
+  2000s intercensal estimates (reconciled to the 2010 Census)
+  File: co-est00int-tot.csv
+Source B: 2010-2019
+  2010s intercensal estimates (reconciled to the 2020 Census)
+  File: cc-est2020int-alldata-{state}.csv
+Source C: 2020-2025
+  Vintage 2025 estimates (provisional, will be revised)
+  File: co-est2025-alldata.csv
+
+HOUSING UNITS
+----------------------------------------------------------------
+Source A: 2000-2009
+  2000s housing unit estimates (intercensal, reconciled to the 2010 Census)
+  File: hu-est00int-tot.csv
+Source B: 2010-2019
+  Vintage 2020 housing unit estimates (NOT reconciled to the 2020 Census)
+  File: HU-EST2020_ALL.csv
+Source C: 2020-2025
+  Vintage 2025 housing unit estimates (provisional, will be revised)
+  File: CO-EST2025-HU-{state}.xlsx
+
+WHERE THE SOURCE CHANGES (mention these in your write-up)
+----------------------------------------------------------------
+  2010: switches from source A to source B
+  2020: switches from source B to source C
+
+Jumps across those two seams reflect different estimation methods,
+not necessarily real change. Do not compute growth across a seam;
+calculate growth within a segment (2000-09, 2010-19, 2020-25).
+
+Seam sizes: population
+
+Site  FIPS   County                          Seam              Before       After   Change
+PRIN  41013  Crook County, Oregon            2009->2010      21,410      20,877    -2.5%
+PRIN  41013  Crook County, Oregon            2019->2020      24,197      24,933     3.0%
+RENO  32031  Washoe County, Nevada           2009->2010     417,722     422,226     1.1%
+RENO  32031  Washoe County, Nevada           2019->2020     481,911     487,728     1.2%
+MESA  04013  Maricopa County, Arizona        2009->2010   3,803,779   3,821,703     0.5%
+MESA  04013  Maricopa County, Arizona        2019->2020   4,363,090   4,445,025     1.9%
+TEMP  48027  Bell County, Texas              2009->2010     301,050     312,938     3.9%
+TEMP  48027  Bell County, Texas              2019->2020     365,606     372,407     1.9%
+ALTO  19153  Polk County, Iowa               2009->2010     425,737     432,327     1.5%
+ALTO  19153  Polk County, Iowa               2019->2020     489,825     493,013     0.7%
+FORC  37161  Rutherford County, North Carol  2009->2010      67,561      67,673     0.2%
+FORC  37161  Rutherford County, North Carol  2019->2020      64,603      64,370    -0.4%
+BOYD  51117  Mecklenburg County, Virginia    2009->2010      32,815      32,707    -0.3%
+BOYD  51117  Mecklenburg County, Virginia    2019->2020      30,359      30,285    -0.2%
+LOCK  36063  Niagara County, New York        2009->2010     216,043     216,570     0.2%
+LOCK  36063  Niagara County, New York        2019->2020     213,145     212,118    -0.5%
+KCMO  29047  Clay County, Missouri           2009->2010     219,669     222,661     1.4%
+KCMO  29047  Clay County, Missouri           2019->2020     250,952     254,121     1.3%
+
+Seam sizes: housing_units
+
+Site  FIPS   County                          Seam              Before       After   Change
+PRIN  41013  Crook County, Oregon            2009->2010      10,196      10,215     0.2%
+PRIN  41013  Crook County, Oregon            2019->2020      11,202      11,256     0.5%
+RENO  32031  Washoe County, Nevada           2009->2010     184,249     185,018     0.4%
+RENO  32031  Washoe County, Nevada           2019->2020     205,452     208,473     1.5%
+MESA  04013  Maricopa County, Arizona        2009->2010   1,632,512   1,642,274     0.6%
+MESA  04013  Maricopa County, Arizona        2019->2020   1,790,514   1,819,557     1.6%
+TEMP  48027  Bell County, Texas              2009->2010     123,486     125,954     2.0%
+TEMP  48027  Bell County, Texas              2019->2020     144,242     148,178     2.7%
+ALTO  19153  Polk County, Iowa               2009->2010     181,653     182,540     0.5%
+ALTO  19153  Polk County, Iowa               2019->2020     207,870     210,967     1.5%
+FORC  37161  Rutherford County, North Carol  2009->2010      33,749      33,895     0.4%
+FORC  37161  Rutherford County, North Carol  2019->2020      34,581      32,476    -6.1%
+BOYD  51117  Mecklenburg County, Virginia    2009->2010      18,596      18,601     0.0%
+BOYD  51117  Mecklenburg County, Virginia    2019->2020      19,067      19,024    -0.2%
+LOCK  36063  Niagara County, New York        2009->2010      98,976      99,207     0.2%
+LOCK  36063  Niagara County, New York        2019->2020     100,724     100,179    -0.5%
+KCMO  29047  Clay County, Missouri           2009->2010      93,159      93,946     0.8%
+KCMO  29047  Clay County, Missouri           2019->2020      99,685     105,800     6.1%
+
+Housing overlap check (2010 value in the 2000s file vs the 2010s file)
+
+Site  FIPS     2010 in file A  2010 in file B  Difference
+PRIN  41013            10,208          10,215        0.1%
+RENO  32031           184,944         185,018        0.0%
+MESA  04013         1,640,363       1,642,274        0.1%
+TEMP  48027           125,960         125,954       -0.0%
+ALTO  19153           182,602         182,540       -0.0%
+FORC  37161            33,883          33,895        0.0%
+BOYD  51117            18,600          18,601        0.0%
+LOCK  36063            99,158          99,207        0.0%
+KCMO  29047            93,959          93,946       -0.0%
+
+Other cautions
+----------------------------------------------------------------
+  Population 2021-2025 and housing 2020-2025 are provisional (will be revised).
+  Housing 2010-2019 is Vintage 2020: it is NOT revised to match the 2020
+    Census, so expect a larger jump at the 2019->2020 seam than for population.
+  All values are Census estimates (July 1), not decennial census counts.
+  July 1 vs annual data: population and housing units are July 1 snapshots
+    (mid-year counts). QCEW, BEA and similar are full calendar-year totals or
+    averages. For per-capita ratios, divide the full-year value by the July 1
+    count. Do not treat the two as the same kind of number.
+  Housing 2020-2025 comes from Excel files; its parsing was written without
+    a sample file. Spot check a couple of values against census.gov.
+
+No year-over-year changes over 15%.

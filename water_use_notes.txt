@@ -1,0 +1,70 @@
+WATER USE (USGS): SOURCE NOTES
+================================================================
+
+Source: USGS ScienceBase release '1985 to 2015 county-level data' (doi 10.5066/P9TA1DI9).
+USGS estimates county water use only every 5 years. This is NOT an annual series.
+Values are a daily average (million gallons per day) for that single year, fresh water only.
+2020 is not in this release (rows say NOT_COLLECTED).
+
+Counties matched (check these names against your sites)
+----------------------------------------------------------------
+  PRIN  41013  OR  Crook County
+  RENO  32031  NV  Washoe County
+  MESA  04013  AZ  Maricopa County
+  TEMP  48027  TX  Bell County
+  ALTO  19153  IA  Polk County
+  FORC  37161  NC  Rutherford County
+  BOYD  51117  VA  Mecklenburg County
+  LOCK  36063  NY  Niagara County
+  KCMO  29047  MO  Clay County
+
+Definitions
+----------------------------------------------------------------
+  water_irrigation_groundwater_mgd: Fresh groundwater withdrawn for irrigation   [source: IR.WGWFr]
+  water_irrigation_surface_water_mgd: Fresh surface water withdrawn for irrigation   [source: IR.WSWFr]
+  water_irrigation_withdrawals_mgd: Fresh water withdrawn for irrigation, total (groundwater + surface water)   [source: IR.WGWFr + IR.WSWFr]
+  water_public_supply_withdrawals_mgd: Fresh water withdrawn by public water supply systems (groundwater + surface water)   [source: PS.WGWFr + PS.WSWFr]
+  Irrigation Type values seen for these counties: ['Crop', 'Golf', 'Total']. Only 'Total' is used.
+
+Irrigation withdrawals, total (Mgal/d)
+----------------------------------------------------------------
+Site  FIPS            2000        2005        2010        2015        2020
+PRIN  41013         224.49      258.65 COUNTY_YEAR COUNTY_YEAR NOT_COLLECT
+RENO  32031    COUNTY_YEAR       35.99 COUNTY_YEAR COUNTY_YEAR NOT_COLLECT
+MESA  04013        1426.61     1204.47 COUNTY_YEAR COUNTY_YEAR NOT_COLLECT
+TEMP  48027           3.04        0.82        2.55        1.64 NOT_COLLECT
+ALTO  19153    COUNTY_YEAR COUNTY_YEAR COUNTY_YEAR COUNTY_YEAR NOT_COLLECT
+FORC  37161    COUNTY_YEAR COUNTY_YEAR COUNTY_YEAR COUNTY_YEAR NOT_COLLECT
+BOYD  51117    COUNTY_YEAR COUNTY_YEAR COUNTY_YEAR COUNTY_YEAR NOT_COLLECT
+LOCK  36063    COUNTY_YEAR COUNTY_YEAR COUNTY_YEAR COUNTY_YEAR NOT_COLLECT
+KCMO  29047           0.12        0.12        0.03        0.74 NOT_COLLECT
+
+Public supply withdrawals (Mgal/d)
+----------------------------------------------------------------
+Site  FIPS            2000        2005        2010        2015        2020
+PRIN  41013           1.45        1.15        1.55        2.11 NOT_COLLECT
+RENO  32031          92.62       76.09       77.61       55.72 NOT_COLLECT
+MESA  04013         738.55      783.73      805.74      776.54 NOT_COLLECT
+TEMP  48027          83.18      101.41       26.00       16.31 NOT_COLLECT
+ALTO  19153          50.77       56.83       57.01       56.09 NOT_COLLECT
+FORC  37161          11.62        9.87        8.14        7.68 NOT_COLLECT
+BOYD  51117           2.00        1.64        1.77        1.87 NOT_COLLECT
+LOCK  36063          45.91       45.90       43.88       49.46 NOT_COLLECT
+KCMO  29047         165.95      170.40      136.82      124.21 NOT_COLLECT
+
+Status words
+----------------------------------------------------------------
+  OK                       value present
+  NA_IN_SOURCE             USGS shows #N/A for at least one part; no total is computed
+  COUNTY_YEAR_NOT_IN_FILE  that county/year has no row (or no 'Total' irrigation row)
+  DUPLICATE_ROWS_IN_SOURCE more than one matching row; not used, check the source file
+  NOT_COLLECTED            year not in this release
+A zero is a real zero reported by USGS. Blank is never zero.
+
+Cautions
+----------------------------------------------------------------
+  County totals include every user in the county, so a change cannot be attributed to a data center.
+  Only 4 data points per county (2000, 2005, 2010, 2015).
+  Method codes differ by state and year, so estimation methods may change between years.
+  Public supply here = fresh groundwater + fresh surface water withdrawals.
+
